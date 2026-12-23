@@ -1,4 +1,4 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -8,7 +8,6 @@
 <title>Dharmendra Rajput | Data Analyst Portfolio</title>
 
 <meta name="description" content="Explore Dharmendra Rajput's Data Analyst portfolio featuring Python, SQL, Excel, Power BI, data analytics projects and dashboards.">
-
 <meta name="author" content="Dharmendra Rajput">
 <meta name="theme-color" content="#0b1728">
 
@@ -22,8 +21,6 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
-
-/* ================= ROOT ================= */
 
 :root {
     --bg: #f5f7fb;
@@ -120,7 +117,7 @@ section {
     color: var(--muted);
 }
 
-/* ================= NAVBAR ================= */
+/* NAVBAR */
 
 header {
     position: sticky;
@@ -176,7 +173,7 @@ nav {
     font-size: 13px;
 }
 
-/* ================= HERO ================= */
+/* HERO */
 
 .hero {
     display: grid;
@@ -306,7 +303,7 @@ nav {
     color: var(--muted);
 }
 
-/* ================= ABOUT ================= */
+/* ABOUT */
 
 .about-content {
     max-width: 800px;
@@ -334,7 +331,7 @@ nav {
     font-weight: 600;
 }
 
-/* ================= SKILLS ================= */
+/* SKILLS */
 
 .skills-grid {
     display: grid;
@@ -383,7 +380,7 @@ nav {
     font-weight: 600;
 }
 
-/* ================= PROJECTS ================= */
+/* PROJECTS */
 
 .projects-grid {
     display: grid;
@@ -466,7 +463,7 @@ nav {
     text-decoration: none;
 }
 
-/* ================= EXPERIENCE ================= */
+/* EXPERIENCE */
 
 .experience-card {
     background: var(--surface);
@@ -484,7 +481,13 @@ nav {
     color: var(--muted);
 }
 
-/* ================= EDUCATION ================= */
+/* EDUCATION */
+
+.education-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
 
 .education-card {
     background: var(--surface);
@@ -497,7 +500,7 @@ nav {
     margin-bottom: 8px;
 }
 
-/* ================= CONTACT ================= */
+/* CONTACT */
 
 .contact-box {
     background: var(--surface);
@@ -520,7 +523,7 @@ nav {
     gap: 12px;
 }
 
-/* ================= FOOTER ================= */
+/* FOOTER */
 
 footer {
     padding: 30px 0;
@@ -536,7 +539,7 @@ footer {
     font-weight: 700;
 }
 
-/* ================= ANIMATIONS ================= */
+/* ANIMATIONS */
 
 .js .reveal {
     opacity: 0;
@@ -562,7 +565,7 @@ footer {
     }
 }
 
-/* ================= RESPONSIVE ================= */
+/* RESPONSIVE */
 
 @media (max-width: 850px) {
     .hero {
@@ -597,7 +600,8 @@ footer {
     }
 
     .skills-grid,
-    .projects-grid {
+    .projects-grid,
+    .education-grid {
         grid-template-columns: 1fr;
     }
 
@@ -619,8 +623,6 @@ footer {
 
 <body>
 
-<!-- ================= NAVIGATION ================= -->
-
 <header>
 <nav class="container" aria-label="Main navigation">
 
@@ -635,16 +637,12 @@ footer {
 <li><a href="#contact">Contact</a></li>
 </ul>
 
-<button class="theme-btn" id="theme" type="button"
-aria-label="Switch color theme">🌙 Dark</button>
+<button class="theme-btn" id="theme" type="button" aria-label="Switch color theme">🌙 Dark</button>
 
 </nav>
 </header>
 
-
 <main>
-
-<!-- ================= HERO ================= -->
 
 <div class="container" id="home">
 
@@ -657,8 +655,8 @@ Open to Data Analyst Opportunities
 </div>
 
 <h1>
-    Hi, I'm <br>
-    <span>Dharmendra Rajput</span>
+Hi, I'm <br>
+<span>Dharmendra Rajput</span>
 </h1>
 
 <p class="hero-role">
@@ -674,18 +672,13 @@ and visualise data for better business decisions.
 
 <div class="buttons">
 
-<a href="#projects" class="btn btn-primary">
-Explore My Projects
-</a>
+<a href="#projects" class="btn btn-primary">Explore My Projects</a>
 
-<a href="resume.pdf" class="btn btn-secondary" download>
-Download Resume ↓
-</a>
+<a href="resume.pdf" class="btn btn-secondary" download>Download Resume ↓</a>
 
 </div>
 
 </div>
-
 
 <div class="hero-card">
 
@@ -730,9 +723,6 @@ Download Resume ↓
 
 </section>
 
-
-<!-- ================= ABOUT ================= -->
-
 <section class="reveal" id="about">
 
 <div class="section-heading">
@@ -742,33 +732,13 @@ Download Resume ↓
 
 <div class="about-content">
 
-<p>
-Hello! I'm Dharmendra Rajput, a BCA graduate from
-Silver Oak University and a trained Data Analyst.
-</p>
+<p>Hello! I'm Dharmendra Rajput, a BCA graduate from Silver Oak University and a trained Data Analyst.</p>
 
-<p>
-I have developed practical knowledge of Python,
-SQL, Microsoft Excel and Power BI. I enjoy working
-with datasets, identifying patterns, solving
-analytical problems and communicating meaningful
-insights.
-</p>
+<p>I have developed practical knowledge of Python, SQL, Microsoft Excel and Power BI. I enjoy working with datasets, identifying patterns, solving analytical problems and communicating meaningful insights.</p>
 
-<p>
-I have worked on data analytics projects involving
-HR employee attrition and customer shopping behaviour.
-These projects have helped me develop practical
-experience in data cleaning, SQL analysis and
-interactive dashboard development.
-</p>
+<p>I have worked on data analytics projects involving HR employee attrition and customer shopping behaviour. These projects have helped me develop practical experience in data cleaning, SQL analysis and interactive dashboard development.</p>
 
-<p>
-As a fresher, I am looking for an opportunity to
-apply my analytical skills, learn from industry
-professionals and contribute to business growth.
-I am also open to relocation.
-</p>
+<p>As a fresher, I am looking for an opportunity to apply my analytical skills, learn from industry professionals and contribute to business growth. I am also open to relocation.</p>
 
 <div class="about-highlights">
 <span class="highlight">BCA Graduate</span>
@@ -778,21 +748,14 @@ I am also open to relocation.
 </div>
 
 </div>
-
 </section>
-
-
-<!-- ================= SKILLS ================= -->
 
 <section class="reveal" id="skills">
 
 <div class="section-heading">
 <span>WHAT I WORK WITH</span>
 <h2>Technical Skills</h2>
-<p>
-My technical toolkit for data cleaning, analysis,
-visualization and business intelligence.
-</p>
+<p>My technical toolkit for data cleaning, analysis, visualization and business intelligence.</p>
 </div>
 
 <div class="skills-grid">
@@ -800,129 +763,81 @@ visualization and business intelligence.
 <div class="skill-card">
 <h3>🐍 Programming & Libraries</h3>
 <p>Python programming and data analysis</p>
-
 <div class="skill-tags">
-<span>Python</span>
-<span>OOP</span>
-<span>NumPy</span>
-<span>Pandas</span>
-<span>Matplotlib</span>
-<span>Seaborn</span>
-<span>File Handling</span>
-<span>Exception Handling</span>
+<span>Python</span><span>OOP</span><span>NumPy</span><span>Pandas</span>
+<span>Matplotlib</span><span>Seaborn</span><span>File Handling</span><span>Exception Handling</span>
 </div>
 </div>
-
 
 <div class="skill-card">
 <h3>🗄️ Database & SQL</h3>
 <p>Database querying and data management</p>
-
 <div class="skill-tags">
-<span>MySQL</span>
-<span>Joins</span>
-<span>Subqueries</span>
-<span>CTEs</span>
-<span>Window Functions</span>
-<span>Aggregate Functions</span>
-<span>Views</span>
+<span>MySQL</span><span>Joins</span><span>Subqueries</span><span>CTEs</span>
+<span>Window Functions</span><span>Aggregate Functions</span><span>Views</span>
 </div>
 </div>
-
 
 <div class="skill-card">
 <h3>📊 Microsoft Excel</h3>
 <p>Spreadsheet analysis and reporting</p>
-
 <div class="skill-tags">
-<span>VLOOKUP</span>
-<span>XLOOKUP</span>
-<span>INDEX-MATCH</span>
-<span>Pivot Tables</span>
-<span>Pivot Charts</span>
-<span>Slicers</span>
-<span>What-If Analysis</span>
-<span>Regression</span>
+<span>VLOOKUP</span><span>XLOOKUP</span><span>INDEX-MATCH</span>
+<span>Pivot Tables</span><span>Pivot Charts</span><span>Slicers</span>
+<span>What-If Analysis</span><span>Regression</span>
 </div>
 </div>
-
 
 <div class="skill-card">
 <h3>📈 Power BI</h3>
 <p>Business intelligence and dashboards</p>
-
 <div class="skill-tags">
-<span>Power BI Desktop</span>
-<span>Power Query</span>
-<span>DAX</span>
-<span>Data Modeling</span>
-<span>Data Visualization</span>
-<span>Interactive Dashboards</span>
-<span>KPI Reporting</span>
+<span>Power BI Desktop</span><span>Power Query</span><span>DAX</span>
+<span>Data Modeling</span><span>Data Visualization</span>
+<span>Interactive Dashboards</span><span>KPI Reporting</span>
 </div>
 </div>
-
 
 <div class="skill-card">
 <h3>🔍 Data Analytics</h3>
 <p>Analysing data and finding insights</p>
-
 <div class="skill-tags">
-<span>Data Cleaning</span>
-<span>Data Preprocessing</span>
-<span>EDA</span>
-<span>Statistical Analysis</span>
-<span>Data Visualization</span>
-<span>Business Insights</span>
-<span>Problem Solving</span>
+<span>Data Cleaning</span><span>Data Preprocessing</span><span>EDA</span>
+<span>Statistical Analysis</span><span>Data Visualization</span>
+<span>Business Insights</span><span>Problem Solving</span>
 </div>
 </div>
-
 
 <div class="skill-card">
 <h3>🛠️ Tools & Technologies</h3>
 <p>Development and project management</p>
-
 <div class="skill-tags">
-<span>Jupyter Notebook</span>
-<span>VS Code</span>
-<span>Power Bi</span>
-<span>GitHub</span>
-<span>MySQL Workbench</span>
+<span>Jupyter Notebook</span><span>VS Code</span><span>Power BI</span>
+<span>GitHub</span><span>MySQL Workbench</span>
 </div>
 </div>
 
 </div>
-
 </section>
-
-
-<!-- ================= PROJECTS ================= -->
 
 <section class="reveal" id="projects">
 
 <div class="section-heading">
 <span>MY PRACTICAL WORK</span>
 <h2>Projects</h2>
-<p>
-Real-world analytical projects demonstrating
-my technical skills and business understanding.
-</p>
+<p>Real-world analytical projects demonstrating my technical skills and business understanding.</p>
 </div>
-
 
 <div class="projects-grid">
 
-<!-- HR PROJECT -->
-
 <article class="project-card">
 
-<a href="hr-dashboard.png" target="_blank"
-rel="noopener" aria-label="Open HR dashboard image">
+<a href="./Portfolio%20Website%20Dk/hr-dashboard.png"
+target="_blank" rel="noopener" aria-label="Open HR dashboard image">
 
 <img
 class="project-image"
-src="hr-dashboard.png"
+src="./Portfolio%20Website%20Dk/hr-dashboard.png"
 alt="HR Employee Attrition Dashboard"
 width="868"
 height="453"
@@ -932,29 +847,19 @@ loading="lazy">
 
 <div class="project-body">
 
-<span class="project-category">
-HR ANALYTICS
-</span>
-
+<span class="project-category">HR ANALYTICS</span>
 <h3>HR Employee Attrition Analysis</h3>
 
 <dl class="project-details">
 
 <div>
 <dt>Business Problem</dt>
-<dd>
-Identify employee attrition patterns and understand
-which employee groups have higher attrition rates.
-</dd>
+<dd>Identify employee attrition patterns and understand which employee groups have higher attrition rates.</dd>
 </div>
 
 <div>
 <dt>Approach</dt>
-<dd>
-Cleaned and prepared the HR dataset using pandas,
-answered 20 business questions using SQL and
-developed an interactive Power BI dashboard.
-</dd>
+<dd>Cleaned and prepared the HR dataset using pandas, answered 20 business questions using SQL and developed an interactive Power BI dashboard.</dd>
 </div>
 
 <div>
@@ -966,68 +871,46 @@ developed an interactive Power BI dashboard.
 
 <div class="project-result">
 <strong>Key Findings</strong><br>
-Overall attrition: 16.12%. Employees working overtime:
-30.53% attrition compared with 10.44% without overtime.
-Sales Representatives: 39.76% attrition.
-Employees aged 18–25: 35.77% attrition.
+Overall attrition: 16.12%. Employees working overtime: 30.53% attrition compared with 10.44% without overtime. Sales Representatives: 39.76% attrition. Employees aged 18–25: 35.77% attrition.
 </div>
 
 <div class="project-links">
-<a href="https://github.com/DharmendraRajput1432/HR_Attrition_Analytics_Project"
-target="_blank" rel="noopener">
-GitHub ↗
-</a>
+<a href="https://github.com/DharmendraRajput1432/HR_Attrition_Analytics_Project" target="_blank" rel="noopener">GitHub ↗</a>
 </div>
 
 </div>
 </article>
 
-
-<!-- CUSTOMER PROJECT -->
-
 <article class="project-card">
 
-    <a href="customer_behavior_dashbord.png" target="_blank"
-    rel="noopener" aria-label="Open HR dashboard image">
+<a href="./Portfolio%20Website%20Dk/customer_behavior_dashbord.png"
+target="_blank" rel="noopener" aria-label="Open Customer Shopping Behavior dashboard">
 
-    <img
-    class="project-image"
-    src="customer_behavior_dashbord.png"
-    alt="Customer Shopping Behavior Analitic Dashboard"
-    width="868"
-    height="453"
-    loading="lazy">
+<img
+class="project-image"
+src="./Portfolio%20Website%20Dk/customer_behavior_dashbord.png"
+alt="Customer Shopping Behavior Analytics Dashboard"
+width="868"
+height="453"
+loading="lazy">
 
-    </a>
-
+</a>
 
 <div class="project-body">
 
-<span class="project-category">
-CUSTOMER ANALYTICS
-</span>
-
+<span class="project-category">CUSTOMER ANALYTICS</span>
 <h3>Customer Shopping Behavior Analysis</h3>
 
 <dl class="project-details">
 
 <div>
 <dt>Business Problem</dt>
-<dd>
-Understand customer shopping behaviour and
-identify useful purchasing patterns from
-3,900 purchase records.
-</dd>
+<dd>Understand customer shopping behaviour and identify useful purchasing patterns from 3,900 purchase records.</dd>
 </div>
 
 <div>
 <dt>Approach</dt>
-<dd>
-Cleaned data using pandas, handled 37 missing
-review ratings using the median, created
-age-group and purchase-frequency features
-and performed SQL analysis.
-</dd>
+<dd>Cleaned data using pandas, handled 37 missing review ratings using the median, created age-group and purchase-frequency features and performed SQL analysis.</dd>
 </div>
 
 <div>
@@ -1039,26 +922,18 @@ and performed SQL analysis.
 
 <div class="project-result">
 <strong>Project Objective</strong><br>
-Analyse purchasing patterns, customer segments,
-product performance and revenue trends.
+Analyse purchasing patterns, customer segments, product performance and revenue trends.
 </div>
 
 <div class="project-links">
-<a href="https://github.com/DharmendraRajput1432/customer_behavior_analysis"
-target="_blank" rel="noopener">
-GitHub ↗
-</a>
+<a href="https://github.com/DharmendraRajput1432/customer_behavior_analysis" target="_blank" rel="noopener">GitHub ↗</a>
 </div>
 
 </div>
 </article>
 
 </div>
-
 </section>
-
-
-<!-- ================= EXPERIENCE ================= -->
 
 <section class="reveal" id="experience">
 
@@ -1068,25 +943,14 @@ GitHub ↗
 </div>
 
 <div class="experience-card">
-
 <h3>Data Analyst – Fresher</h3>
-
 <p>Entry-Level Candidate · 2026</p>
-
 <p style="margin-top:12px;">
-Completed Data Analyst training and developed
-hands-on project experience in Python, SQL,
-Excel and Power BI. Currently seeking an
-opportunity to begin my professional career
-in data analytics.
+Completed Data Analyst training and developed hands-on project experience in Python, SQL, Excel and Power BI. Currently seeking an opportunity to begin my professional career in data analytics.
 </p>
-
 </div>
 
 </section>
-
-
-<!-- ================= EDUCATION ================= -->
 
 <section class="reveal" id="education">
 
@@ -1095,7 +959,7 @@ in data analytics.
 <h2>Education & Training</h2>
 </div>
 
-<div class="grid">
+<div class="education-grid">
 
 <div class="education-card">
 <h3>Bachelor of Computer Applications</h3>
@@ -1113,9 +977,6 @@ in data analytics.
 
 </section>
 
-
-<!-- ================= CONTACT ================= -->
-
 <section class="reveal" id="contact">
 
 <div class="section-heading">
@@ -1127,73 +988,42 @@ in data analytics.
 
 <h3>Have an opportunity or project in mind?</h3>
 
-<p>
-I'm actively looking for entry-level Data Analyst
-opportunities. Feel free to connect with me
-for professional opportunities and collaboration.
-</p>
+<p>I'm actively looking for entry-level Data Analyst opportunities. Feel free to connect with me for professional opportunities and collaboration.</p>
 
 <div class="contact-links">
 
 <a class="btn btn-primary"
 href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=dharmendrakumar40230@gmail.com"
-target="_blank" rel="noopener">
-Email Me
-</a>
+target="_blank" rel="noopener">Email Me</a>
 
 <a class="btn btn-secondary"
 href="https://www.linkedin.com/in/dharmendra-rajput-3a199341a/"
-target="_blank" rel="noopener">
-LinkedIn ↗
-</a>
+target="_blank" rel="noopener">LinkedIn ↗</a>
 
 <a class="btn btn-secondary"
 href="https://github.com/DharmendraRajput1432"
-target="_blank" rel="noopener">
-GitHub ↗
-</a>
+target="_blank" rel="noopener">GitHub ↗</a>
 
 </div>
-
 </div>
-
 </section>
 
 </div>
-
 </main>
 
-
-<!-- ================= FOOTER ================= -->
-
 <footer>
-
 <div class="container">
-
-<p>
-© <span id="year"></span> Dharmendra Rajput.
-All Rights Reserved.
-</p>
-
-<a href="#home" class="back-top">
-Back to Top ↑
-</a>
-
+<p>© <span id="year"></span> Dharmendra Rajput. All Rights Reserved.</p>
+<a href="#home" class="back-top">Back to Top ↑</a>
 </div>
-
 </footer>
-
-
-<!-- ================= JAVASCRIPT ================= -->
 
 <script>
 
 const root = document.documentElement;
 const themeButton = document.getElementById("theme");
 
-// Theme settings
 function setTheme(theme) {
-
     root.dataset.theme = theme;
 
     themeButton.textContent =
@@ -1201,8 +1031,7 @@ function setTheme(theme) {
 
     themeButton.setAttribute(
         "aria-label",
-        theme === "dark" ? "Switch to light theme" :
-        "Switch to dark theme"
+        theme === "dark" ? "Switch to light theme" : "Switch to dark theme"
     );
 }
 
@@ -1222,7 +1051,6 @@ const preferredTheme =
 setTheme(savedTheme || preferredTheme);
 
 themeButton.addEventListener("click", () => {
-
     const newTheme =
         root.dataset.theme === "dark" ? "light" : "dark";
 
@@ -1233,35 +1061,23 @@ themeButton.addEventListener("click", () => {
     } catch (error) {
         // Theme still works without local storage.
     }
-
 });
 
-
-// Current year
 document.getElementById("year").textContent =
     new Date().getFullYear();
 
-
-// Scroll reveal animations
 if ("IntersectionObserver" in window) {
 
     root.classList.add("js");
 
     const observer = new IntersectionObserver(
         (entries, observer) => {
-
             entries.forEach(entry => {
-
                 if (entry.isIntersecting) {
-
                     entry.target.classList.add("visible");
-
                     observer.unobserve(entry.target);
-
                 }
-
             });
-
         },
         { threshold: 0.12 }
     );
@@ -1269,10 +1085,10 @@ if ("IntersectionObserver" in window) {
     document.querySelectorAll(".reveal").forEach(element => {
         observer.observe(element);
     });
-
 }
 
 </script>
 
 </body>
 </html>
+```
